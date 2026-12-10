@@ -1,0 +1,12 @@
+{
+  "name": "latest-framework",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure": "^3.22.1",
+    "allure-playwright": "^3.16.0",
+    "xlsx": "^0.18.5"
+  }
+}

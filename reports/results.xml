@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="12.105063">
+<testsuite name="com.web.automation\ab.spec.ts" timestamp="2026-12-08T14:19:28.199Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.405" errors="0">
+<testcase name="Login Test Suite › Verify valid login" classname="com.web.automation\ab.spec.ts" time="7.405">
+<system-out>
+<![CDATA[[INFO] Opened URL: https://testautomationpractice.blogspot.com/
+[INFO] Entered value in: User TB
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
