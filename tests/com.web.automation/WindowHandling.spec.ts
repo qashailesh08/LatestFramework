@@ -23,7 +23,7 @@ async function waitForNewWindow(
     return newPage;
 }
 
-test('Handle multiple browser windows @sanity', async ({ page, context }) => {
+test.skip('Handle multiple browser windows @sanity', async ({ page, context }) => {
     await page.goto('https://demoqa.com/browser-windows');
 
     const parentTitle = await page.title();

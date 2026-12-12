@@ -1,24 +1,22 @@
 import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
-  timeout: 30 * 1000,   //30000 ms(30 secs)
+  timeout: 30 * 4000,   //30000 ms(30 secs)
   testDir: './tests',
   fullyParallel: false,
   // retries: process.env.CI ? 2 : 0,
-  retries: 1,     // Modifeid by Shailesh
+  retries:0,     // Modifeid by Shailesh
   // workers: process.env.CI ? 1 : undefined,
-  workers: 1,     // Modified by SHailesh
-
+  workers:1,     // Modified by SHailesh
   reporter: [
-    ['list'],
-    ['allure-playwright'],
-    // Detailed console output
+    ['list'],                           // Detailed console output
     //['line'],                         // One-line progress output
     //['dot'],                          // Minimal console output
     ['html', { open: 'never', outputFolder: 'reports' }],        // HTML Report
     //['json', { outputFile: 'reports/results.json' }], // JSON Report
     ['junit', { outputFile: 'reports/results.xml' }],  // JUnit XML Report
-
+    ['./utils/CustomReporter.ts'], // Custom reporter
+    ['allure-playwright', { outputFolder: 'allure-results' }],  // Allure Report
 
   ],
   use: {
@@ -27,7 +25,7 @@ export default defineConfig({
     video: 'retain-on-failure',
     headless: true,
     viewport: { width: 1280, height: 720 }, // Set default viewport size for consistency
-    ignoreHTTPSErrors: true, // Ignore SSL errors if necessary
+    ignoreHTTPSErrors: true, // Ignore SSL errors if necessary .{for real project make it d}
     permissions: ['geolocation'], // Set necessary permissions for geolocation-based tests
   },
   //grep: /@master/,

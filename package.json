@@ -1,12 +1,41 @@
 {
-  "name": "latest-framework",
+  "name": "pw_opencart_ai",
   "version": "1.0.0",
-  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:all": "npx playwright test",
+    "test:api": "playwright test --grep @api",
+    "test:flikart": "playwright test --grep @flikart",
+    "test:web": "playwright test --grep @web",
+    "test:master": "playwright test --grep @master",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:regression": "playwright test --grep @regression",
+    "test:e2e": "playwright test --grep @e2e",
+    "test:datadriven": "playwright test --grep @datadriven",
+    "test:critical": "npx playwright test --grep @critical",
+    "test:master:headed": "playwright test --grep @sanity --headed",
+    "test:sanity:debug": "playwright test --grep @sanity --debug"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11",
-    "allure": "^3.22.1",
-    "allure-playwright": "^3.16.0",
+    "@playwright/test": "^1.63.0",
+    "@types/luxon": "^3.7.5",
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@faker-js/faker": "^10.6.0",
+    "ajv": "^8.20.0",
+    "allure-playwright": "^3.12.2",
+    "csv-parse": "^7.0.2",
+    "dotenv": "^18.0.3",
+    "luxon": "^3.7.2",
+    "mysql2": "^3.24.4",
     "xlsx": "^0.18.5"
   }
 }
