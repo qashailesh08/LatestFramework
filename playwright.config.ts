@@ -5,9 +5,9 @@ export default defineConfig({
   testDir: './tests',
   fullyParallel: false,
   // retries: process.env.CI ? 2 : 0,
-  retries:0,     // Modifeid by Shailesh
+  retries: 0,     // Modifeid by Shailesh
   // workers: process.env.CI ? 1 : undefined,
-  workers:1,     // Modified by SHailesh
+  workers: 1,     // Modified by SHailesh
   reporter: [
     ['list'],                           // Detailed console output
     //['line'],                         // One-line progress output
@@ -34,7 +34,7 @@ export default defineConfig({
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
-    /*
+
     {
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
@@ -43,6 +43,6 @@ export default defineConfig({
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
     }
-    */
+
   ],
 });
