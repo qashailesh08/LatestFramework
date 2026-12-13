@@ -1,0 +1,4 @@
+[INFO] Opened URL: https://www.saucedemo.com/
+[INFO] Entered value in: Username
+[INFO] Entered value in: Password
+[INFO] Clicked: Login Button

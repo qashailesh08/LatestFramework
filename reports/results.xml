@@ -1,11 +1,62 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="12.105063">
-<testsuite name="com.web.automation\ab.spec.ts" timestamp="2026-12-08T14:19:28.199Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.405" errors="0">
-<testcase name="Login Test Suite › Verify valid login" classname="com.web.automation\ab.spec.ts" time="7.405">
+<testsuites id="" name="" tests="7" failures="0" skipped="3" errors="0" time="11.809998">
+<testsuite name="com.web.automation\ab.spec.ts" timestamp="2026-12-13T03:14:04.429Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.671" errors="0">
+<testcase name="Login Test Suite › Verify valid login @smoke" classname="com.web.automation\ab.spec.ts" time="5.671">
 <system-out>
 <![CDATA[[INFO] Opened URL: https://testautomationpractice.blogspot.com/
 [INFO] Entered value in: User TB
 ]]>
 </system-out>
+</testcase>
+</testsuite>
+<testsuite name="com.web.automation\demosauce.spec.ts" timestamp="2026-12-13T03:14:04.429Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.63" errors="0">
+<testcase name="TC001- Valid Login @smoke" classname="com.web.automation\demosauce.spec.ts" time="1.63">
+<system-out>
+<![CDATA[Login Page Title:-  Sauce Demo
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="com.web.automation\Login.spec.ts" timestamp="2026-12-13T03:14:04.429Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.116" errors="0">
+<testcase name="Login Test Suite › Verify valid login" classname="com.web.automation\Login.spec.ts" time="1.116">
+<system-out>
+<![CDATA[[INFO] Opened URL: https://www.saucedemo.com/
+[INFO] Entered value in: Username
+[INFO] Entered value in: Password
+[INFO] Clicked: Login Button
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="com.web.automation\vtigerlogin.spec.ts" timestamp="2026-12-13T03:14:04.429Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="TC001- Login with valid data @smoke" classname="com.web.automation\vtigerlogin.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TC002- Login with invalid data @reggresion" classname="com.web.automation\vtigerlogin.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="com.web.automation\WindowHandling.spec.ts" timestamp="2026-12-13T03:14:04.429Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Handle multiple browser windows @sanity" classname="com.web.automation\WindowHandling.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="seed.spec.ts" timestamp="2026-12-13T03:14:04.429Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.25" errors="0">
+<testcase name="Test group › seed" classname="seed.spec.ts" time="0.25">
 </testcase>
 </testsuite>
 </testsuites>

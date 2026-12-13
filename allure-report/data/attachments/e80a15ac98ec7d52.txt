@@ -1,0 +1,2 @@
+[INFO] Opened URL: https://testautomationpractice.blogspot.com/
+[INFO] Entered value in: User TB
